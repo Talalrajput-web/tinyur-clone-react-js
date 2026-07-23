@@ -17,7 +17,7 @@ function Shortener() {
     try {
       setLoading(true);
 
-      const res = await axios.post(`${BASE_URL}/save`, {
+      const res = await axios.post(`${BASE_URL}save`, {
         longUrl,
       });
 
