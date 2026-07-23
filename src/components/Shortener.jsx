@@ -6,7 +6,7 @@ function Shortener() {
   const [shortURL, setShortURL] = useState("");
   const [loading, setLoading] = useState(false);
 
-  const BASE_URL = "https://mvc-tiny-production.up.railway.app";
+  const BASE_URL = "https://mvc-tiny-production.up.railway.app/";
 
   const handleShorten = async () => {
     if (!longUrl.trim()) {
